@@ -7,3 +7,9 @@
   from = "/*"
   to = "/index.html"
   status = 200
+
+# LIT concept app: a pitch prototype, kept out of search
+[[headers]]
+  for = "/lit/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
